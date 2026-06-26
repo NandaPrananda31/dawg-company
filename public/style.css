@@ -1,0 +1,424 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: #808080; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    position: relative;
+    top: 0;
+    z-index: 100;
+    height: 70px;
+    align-items: center;
+    width: 1513px;
+}
+
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+
+.logo-img {
+    height: 100px;      
+    width: auto;        
+    display: block;
+    align-items: center;
+    padding: 0px 30px;
+
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero-section {
+    background-image: linear-gradient(rgba(20, 19, 19, 0.75), rgba(20, 19, 19, 0.75)), 
+                      url('/images/BackGroundDawgCumpany.webp');
+    
+    background-size: cover;       
+    background-position: center;   
+    background-repeat: no-repeat;
+    background-blend-mode: overlay; 
+
+    
+    min-height: 80vh;              
+    width: 100%;                   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px; 
+    text-align: center;
+    color: #ffffff;
+    z-index: 2;
+
+    
+    background-color: rgba(0, 0, 0, 0.6); 
+    padding: 40px;                        
+    border-radius: 15px;                  
+    
+    /* --- EFEK KACA MODERN (Opsional) --- */
+    backdrop-filter: blur(8px);           /* Membuat gambar di belakang kotak menjadi agak blur */
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Garis tepi tipis agar terlihat lebih premium */
+    
+    /* Memberikan sedikit bayangan di bawah kotak transparan */
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Label kecil di atas judul utama */
+.hero-content .sub-title {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ff4500; /* Menggunakan warna aksen oranye seperti logo Anda */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+/* Judul Utama */
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #b04904;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+/* Deskripsi Singkat */
+.hero-content p {
+    font-size: 18px;
+    color: #fe7b00;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+
+/* Gaya Tombol Utama (Primary) */
+.btn-primary {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #333333;
+}
+
+/* Gaya Tombol Kedua (Secondary) */
+.btn-secondary {
+    background-color: transparent;
+    color: #1a1a1a;
+    border: 2px solid #1a1a1a;
+    padding: 10px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* Responsif untuk layar HP */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 30px;
+    }
+    .hero-content p {
+        font-size: 16px;
+    }
+    .hero-buttons {
+        flex-direction: column; /* Tombol bertumpuk ke bawah di layar HP */
+    }
+}
+
+/* --- Styling Section Visi Misi --- */
+.visimisi-section {
+    background-color: #f9f9f9; /* Warna latar belakang halaman luar */
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.visimisi-container {
+    display: flex;
+    gap: 30px; /* Jarak antara kotak visi dan misi */
+    max-width: 1000px;
+    width: 100%;
+}
+
+/* Base style untuk kedua kotak */
+.box-visimisi {
+    flex: 1; /* Membuat kedua kotak memiliki lebar yang sama besar */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Bayangan halus */
+    transition: transform 0.3s ease;
+}
+
+.box-visimisi:hover {
+    transform: translateY(-5px); /* Efek sedikit terangkat saat di-hover kursor */
+}
+
+.box-visimisi h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.box-visimisi p, .box-visimisi ul {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.box-visimisi ul {
+    padding-left: 20px; /* Jarak titik-titik list (bullet points) */
+}
+
+.box-visimisi li {
+    margin-bottom: 10px;
+}
+
+/* --- PENGATURAN WARNA KOTAK --- */
+
+/* Kotak Visi (Latar Putih, Tulisan & Aksen Oranye) */
+.box-visi {
+    background-color: #808080;
+    color: #ffff;
+    border-top: 5px solid #ff4500; /* Garis aksen oranye di bagian atas kotak */
+}
+
+.box-visi h2 {
+    color: #ff4500; /* Judul Visi berwarna oranye */
+}
+
+/* Kotak Misi (Latar Oranye, Tulisan Putih) */
+.box-misi {
+    background-color: #808080;
+    color: #ffffff;
+}
+
+.box-misi h2 {
+    color: #ff4500; /* Judul Misi berwarna putih */
+}
+
+/* --- RESPONSIVE DESIGN (Untuk Layran HP) --- */
+@media (max-width: 768px) {
+    .visimisi-container {
+        flex-direction: column; /* Kotak otomatis bertumpuk atas-bawah di HP */
+        gap: 20px;
+    }
+}
+
+/* --- Styling Footer Utama --- */
+.main-footer {
+    background-color: #1a1a1a; /* Warna latar belakang gelap */
+    color: #ffffff;
+    padding: 60px 0 20px 0;
+    font-family: sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    gap: 40px;
+}
+
+/* Base style untuk setiap kolom footer */
+.footer-column {
+    flex: 1;
+}
+
+/* Kolom 1: Logo & Tentang */
+.footer-about h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.footer-about h3 span {
+    color: #ff4500; /* Warna oranye pada kata 'Dawg' */
+}
+
+.footer-about p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Kolom 2: Tautan Pintas */
+.footer-column h4 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+/* Garis bawah oranye kecil di bawah judul kolom */
+.footer-column h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 35px;
+    height: 2px;
+    background-color: #ff4500;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+/* Efek saat menu navigasi footer disentuh kursor */
+.footer-links a:hover {
+    color: #ff4500;
+    padding-left: 5px; /* Sedikit bergeser ke kanan */
+}
+
+/* Kolom 3: Kontak */
+.footer-contact p {
+    color: #cccccc;
+    font-size: 14px;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.footer-contact strong {
+    color: #ffffff;
+}
+
+/* --- Bagian Copyright di Bawah --- */
+.footer-bottom {
+    border-top: 1px solid #333333;
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #888888;
+    font-size: 13px;
+}
+
+/* --- RESPONSIVE DESIGN (Untuk Layar HP) --- */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; /* Kolom berubah susunan menjadi vertikal di HP */
+        gap: 30px;
+        text-align: center;
+    }
+
+    /* Memindahkan posisi garis bawah dekorasi ke tengah saat di HP */
+    .footer-column h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+/* --- SCREEN OPENING TRANSISI --- */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #1a1a1a; /* Latar belakang gelap saat opening agar logo menonjol */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Memastikan layar ini berada di paling depan */
+    transition: opacity 0.8s cubic-bezier(0.77, 0, 0.175, 1), visibility 0.8s;
+}
+
+/* Container Konten */
+.preloader-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.preloader-logo {
+    width: 180px; 
+    height: auto;
+    animation: pulse 1.8s infinite ease-in-out;
+}
+
+.loader-line {
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(to right, #ff4500, #ff8c00); /* Warna gradasi oranye */
+    border-radius: 3px;
+    position: relative;
+    overflow: hidden;
+}
+
+.loader-line::after {
+    content: '';
+    position: absolute;
+    left: -50%;
+    height: 100%;
+    width: 50%;
+    background-color: #ffffff;
+    animation: loadingBar 1.2s infinite ease-in-out;
+}
+
+/* Kelas khusus untuk memicu transisi menghilang lewat JS */
+#preloader.fade-out {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* --- KEYFRAMES ANIMASI --- */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(0.95);
+        filter: drop-shadow(0 0 5px rgba(255, 69, 0, 0.2));
+    }
+    50% {
+        transform: scale(1.05);
+        filter: drop-shadow(0 0 20px rgba(255, 69, 0, 0.6));
+    }
+}
+
+@keyframes loadingBar {
+    0% { left: -50%; }
+    100% { left: 100%; }
+}
